@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+env/
+logrocket_env/
+
+# Django secret key location (if using a .env file for secrets)
+.env
+
+# SQLite database file
+db.sqlite3
+
+# Other potential files to ignore (e.g., Mac OS specific files, IDE files)
+.DS_Store
+.idea/
+
+# Static files collection directory
+staticfiles/
